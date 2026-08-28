@@ -1,0 +1,8 @@
+{
+  "name": "Walking Cat - হাঁটা বিড়াল",
+  "description": "An interactive, beautifully animated walking cat with fluid procedural motion, interactive toys, customizable breeds, environments, and sound effects.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
